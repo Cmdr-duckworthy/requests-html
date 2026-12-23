@@ -3,11 +3,11 @@ Requests-HTML: HTML Parsing for Humans™
 
 .. image:: https://farm5.staticflickr.com/4695/39152770914_a3ab8af40d_k_d.jpg
 
-.. image:: https://github.com/S1xinch/requests-html/actions/workflows/tests.yml/badge.svg
-    :target: https://github.com/S1xinch/requests-html/actions/workflows/tests.yml
+.. image:: https://github.com/Cmdr-duckworthy/requests-html/actions/workflows/tests.yml/badge.svg
+    :target: https://github.com/Cmdr-duckworthy/requests-html/actions/workflows/tests.yml
 
 .. image:: https://img.shields.io/badge/license-MIT-blue.svg
-    :target: https://github.com/S1xinch/requests-html/blob/master/LICENSE
+    :target: https://github.com/Cmdr-duckworthy/requests-html/blob/master/LICENSE
 
 **This is a community-maintained fork.** The original
 `psf/requests-html <https://github.com/psf/requests-html>`_ has had no
@@ -17,7 +17,7 @@ release since 0.10.0 (Feb 2019) and no commits to ``master`` since April
 <https://github.com/psf/requests-html/pull/612>`_), several other
 long-stuck upstream bugfixes, and fixes for real install/runtime breakage
 caught by getting CI running again. See the `v0.11.0 release notes
-<https://github.com/S1xinch/requests-html/releases/tag/v0.11.0>`_ for the
+<https://github.com/Cmdr-duckworthy/requests-html/releases/tag/v0.11.0>`_ for the
 full list, and `Known Issues`_ below for what's still broken. A request to
 take over the ``requests-html`` name on PyPI is open at `pypi/support#12243
 <https://github.com/pypi/support/issues/12243>`_; until that resolves,
@@ -319,14 +319,14 @@ straight from this repository:
 
 .. code-block:: shell
 
-    $ pip install git+https://github.com/S1xinch/requests-html.git
+    $ pip install git+https://github.com/Cmdr-duckworthy/requests-html.git
 
 Or pin to a specific release, e.g. `v0.11.0
-<https://github.com/S1xinch/requests-html/releases/tag/v0.11.0>`_:
+<https://github.com/Cmdr-duckworthy/requests-html/releases/tag/v0.11.0>`_:
 
 .. code-block:: shell
 
-    $ pip install git+https://github.com/S1xinch/requests-html.git@v0.11.0
+    $ pip install git+https://github.com/Cmdr-duckworthy/requests-html.git@v0.11.0
 
 **Python 3.9 and above** is tested in CI (3.6 through 3.8 may still work
 but aren't verified).

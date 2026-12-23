@@ -52,7 +52,7 @@ jobs:
 # 2. Once you control the target name on PyPI (existing project, or a
 #    brand-new one), go to that project's "Publishing" settings on
 #    pypi.org and add a trusted publisher:
-#      owner:      S1xinch
+#      owner:      Cmdr-duckworthy
 #      repository: requests-html
 #      workflow:   publish.yml
 #      environment: pypi
